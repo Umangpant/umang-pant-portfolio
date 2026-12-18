@@ -6,7 +6,7 @@ The project demonstrates responsive UI development, interactive functionality, t
 
  🌐 Live Demo
 
-[View Portfolio](https://github.com/Umangpant/umang-pant-portfolio)
+[View Portfolio](umang-pant-portfolio.vercel.app)
 
  👨‍💻 About Me
 
