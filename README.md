@@ -4,10 +4,6 @@ A modern, responsive personal portfolio website built as part of the AveFold Sof
 
 The project demonstrates responsive UI development, interactive functionality, thoughtful design and practical implementation using HTML, CSS and JavaScript.
 
- 🌐 Live Demo
-
-[View Portfolio](umang-pant-portfolio.vercel.app)
-
  👨‍💻 About Me
 
 Hi, I'm Umang Pant, a Software Engineer and 2025 B.Tech Information Technology graduate from GGSIPU.
