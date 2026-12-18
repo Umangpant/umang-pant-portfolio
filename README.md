@@ -81,17 +81,6 @@ The following areas should be checked before submission:
 - Project and social media links.
 - Keyboard navigation and reduced-motion behavior.
 
-## 🎯 Assignment Details
-
-Company: AveFold
-
-Role: Software Engineer
-
-Assignment: Responsive Personal Profile Card Webpage
-
-Development Tool: OpenAI Codex
-
-The assignment requirements were extended with additional design and interaction features to create a more complete personal portfolio experience.
 
 ## 📬 Contact
 
